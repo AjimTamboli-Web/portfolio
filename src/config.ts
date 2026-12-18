@@ -14,10 +14,10 @@ export const TIMING = {
 
 export const ENTER_RISE = 24;
 export const EXIT_LIFT = -16; // design px
-export const MIN_LOADER_MS = 1500;
-export const LOADER_TIMEOUT_MS = 8000;
-export const BURN_MS = 1150;
-export const INTRO_AT_MS = 760;
+export const MIN_LOADER_MS = 600;
+export const LOADER_TIMEOUT_MS = 4000;
+export const BURN_MS = 700;
+export const INTRO_AT_MS = 350;
 export const PILL_BLUR = 16;
 export const CARD_BLUR = 24; // CSS px
 
