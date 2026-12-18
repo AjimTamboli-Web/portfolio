@@ -1,0 +1,120 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 5;
+  padding: var(--header-py) var(--header-px);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  opacity: 0;
+}
+
+.revealed {
+  animation: headerReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.15s forwards;
+}
+
+@keyframes headerReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, calc(18 * var(--u)), 0);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.logoLink {
+  display: block;
+}
+
+.logo {
+  width: var(--logo-w);
+  height: var(--logo-h);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--header-gap);
+}
+
+.pill {
+  display: flex;
+  align-items: center;
+  gap: var(--pill-gap);
+  padding: var(--pill-pad);
+  border: 1px solid var(--color-glass-edge);
+  border-radius: var(--radius-pill);
+  background: var(--color-pill-fill);
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.glassCanvas {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.92;
+  max-width: none;
+  pointer-events: none;
+}
+
+.link {
+  position: relative;
+  z-index: 1;
+  font-size: var(--fs-nav);
+  line-height: var(--lh-nav);
+  padding: var(--pill-link-py) var(--pill-link-px);
+  border-radius: var(--radius-pill);
+}
+
+.active {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.menuPair {
+  display: flex;
+  align-items: center;
+}
+
+.menuLabel {
+  height: var(--control-h);
+  padding: 0 var(--menu-px);
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  color: var(--color-black);
+  font-size: var(--fs-menu);
+  line-height: var(--lh-menu);
+}
+
+.menuRound {
+  width: var(--control-h);
+  height: var(--control-h);
+  border-radius: var(--radius-pill);
+  background: var(--color-white);
+  display: grid;
+  place-items: center;
+}
+
+.menuIcon {
+  width: var(--menu-icon-size);
+  height: var(--menu-icon-size);
+}
+
+@media (max-width: 1023px) {
+  .pill,
+  .menuLabel {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .revealed {
+    animation-duration: 0.01ms;
+    animation-delay: 0s;
+  }
+}

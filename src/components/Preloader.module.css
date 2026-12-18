@@ -1,0 +1,82 @@
+.preloader {
+  position: absolute;
+  inset: 0;
+  z-index: 8;
+}
+
+.done {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.burnHost {
+  position: absolute;
+  inset: 0;
+}
+
+.burnHost :global(canvas) {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.ui {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.uiOut {
+  animation: preloaderUiOut 0.35s ease forwards;
+}
+
+@keyframes preloaderUiOut {
+  from {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    opacity: 0;
+    transform: translate3d(0, calc(10 * var(--u)), 0);
+  }
+}
+
+.counter {
+  --lh: var(--lh-counter);
+  position: absolute;
+  left: var(--counter-left);
+  bottom: var(--counter-bottom);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-stretch: normal;
+  font-size: var(--fs-counter);
+  letter-spacing: var(--ls-counter);
+  color: var(--color-white);
+  text-shadow: var(--shadow-counter);
+  white-space: nowrap;
+}
+
+.track {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: var(--track-h);
+  background: var(--color-track);
+}
+
+.bar {
+  width: 100%;
+  height: 100%;
+  background: var(--color-white);
+  transform: scaleX(0);
+  transform-origin: left center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reducedReady {
+    opacity: 0;
+    transition: opacity 0.2s linear;
+  }
+}

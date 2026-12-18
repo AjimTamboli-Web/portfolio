@@ -1,0 +1,157 @@
+:root {
+  /* Design unit: 1440 x 900 desktop (760 design height floor) */
+  --u: min(100vw / 1440, 100svh / 760);
+
+  /* Scene */
+  --scene-h: 380vh;
+
+  /* Colors */
+  --color-night: #02060b;
+  --color-stage: #061120;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-ice: #61a6f6;
+  --color-frost: #609aca;
+  --color-track: rgba(31, 72, 91, 0.22);
+  --color-pill-fill: rgba(255, 255, 255, 0.12);
+  --color-card-fill: rgba(255, 255, 255, 0.05);
+  --color-card-tint: rgba(255, 255, 255, 0.16);
+  --color-glass-edge: rgba(255, 255, 255, 0.25);
+  --color-orbit-fill: rgba(255, 255, 255, 0.4);
+  --color-orbit-fill-hover: rgba(255, 255, 255, 0.5);
+
+  /* Overlays & Shadows */
+  --cave-shade: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0.16),
+    transparent 25%,
+    transparent 62%,
+    rgba(0, 0, 0, 0.54)
+  );
+  --shadow-card: 0 calc(16 * var(--u)) calc(50 * var(--u)) rgba(0, 20, 45, 0.12);
+  --shadow-cursor-dot: 0 calc(1 * var(--u)) calc(8 * var(--u)) rgba(0, 0, 0, 0.16);
+  --shadow-counter: 0 calc(2 * var(--u)) calc(24 * var(--u)) rgba(20, 59, 78, 0.45);
+
+  /* Typography families */
+  --font-sans: "Instrument Sans", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, serif;
+
+  /* Typography scales (desktop) */
+  --fs-h1: calc(80 * var(--u));
+  --lh-h1: calc(72 * var(--u));
+  --ls-h1: -0.035em;
+
+  --fs-h2: calc(92 * var(--u));
+  --lh-h2: calc(72 * var(--u));
+  --ls-h2: -0.025em;
+
+  --fs-counter: calc(92 * var(--u));
+  --lh-counter: calc(73.6 * var(--u));
+  --ls-counter: -0.035em;
+
+  --fs-body: calc(18 * var(--u));
+  --lh-body: calc(21.96 * var(--u));
+
+  --fs-menu: calc(18 * var(--u));
+  --lh-menu: calc(21 * var(--u));
+
+  --fs-nav: calc(16 * var(--u));
+  --lh-nav: calc(19 * var(--u));
+
+  --fs-card-title: calc(28 * var(--u));
+  --lh-card-title: calc(34 * var(--u));
+
+  --fs-card-text: calc(18 * var(--u));
+  --lh-card-text: calc(21.6 * var(--u));
+
+  /* Spacing & Shape (desktop) */
+  --header-py: calc(20 * var(--u));
+  --header-px: calc(28 * var(--u));
+  --control-h: calc(41 * var(--u));
+  --logo-w: calc(207.54 * var(--u));
+  --logo-h: calc(33 * var(--u));
+  --header-gap: calc(12 * var(--u));
+  --pill-pad: calc(4 * var(--u));
+  --pill-gap: calc(4 * var(--u));
+  --pill-link-py: calc(6 * var(--u));
+  --pill-link-px: calc(16 * var(--u));
+  --menu-px: calc(20 * var(--u));
+  --menu-icon-size: calc(12 * var(--u));
+
+  --copy-left: calc(28 * var(--u));
+  --copy-right: calc(29 * var(--u));
+  --copy-bottom: calc(28 * var(--u));
+  --copy-bottom-final: calc(28 * var(--u));
+  --copy-headline-col: calc(803 * var(--u));
+  --copy-detail-col: calc(330 * var(--u));
+  --copy-row-gap: calc(18 * var(--u));
+  --headline-gap: calc(6.56 * var(--u));
+  --headline-pb: calc(12.8 * var(--u));
+  --cta-mt: calc(28 * var(--u));
+  --cta-py: calc(16 * var(--u));
+  --cta-px: calc(28 * var(--u));
+
+  --card-w: calc(330 * var(--u));
+  --card-radius: calc(28 * var(--u));
+  --card-pt: calc(24 * var(--u));
+  --card-px: calc(24 * var(--u));
+  --card-pb: calc(40 * var(--u));
+  --card-title-mb: calc(10 * var(--u));
+  --card-left-x: calc(28 * var(--u));
+  --card-left-y: 22%;
+  --card-right-x: calc(29 * var(--u));
+  --card-right-y: 49%;
+
+  --counter-left: calc(28 * var(--u));
+  --counter-bottom: calc(36.8 * var(--u));
+  --track-h: calc(4 * var(--u));
+
+  --radius-pill: 99px;
+}
+
+@media (max-width: 1023px) {
+  :root {
+    --u: min(100vw / 415, 100svh / 760);
+
+    --fs-h1: calc(49.8 * var(--u));
+    --lh-h1: calc(44.82 * var(--u));
+
+    --fs-h2: calc(57.27 * var(--u));
+    --lh-h2: calc(44.82 * var(--u));
+
+    --fs-counter: calc(66.7 * var(--u));
+    --lh-counter: calc(53.36 * var(--u));
+
+    --fs-body: calc(16 * var(--u));
+    --lh-body: calc(19.52 * var(--u));
+
+    --fs-card-title: calc(24 * var(--u));
+    --lh-card-title: calc(29 * var(--u));
+
+    --fs-card-text: calc(16 * var(--u));
+    --lh-card-text: calc(19.2 * var(--u));
+
+    --header-py: calc(16 * var(--u));
+    --header-px: calc(18 * var(--u));
+    --logo-w: calc(167.37 * var(--u));
+    --logo-h: calc(26.61 * var(--u));
+
+    --copy-left: calc(18 * var(--u));
+    --copy-right: calc(18 * var(--u));
+    --copy-bottom: calc(22 * var(--u));
+    --copy-bottom-final: calc(18 * var(--u));
+    --headline-gap: calc(6.35 * var(--u));
+    --headline-pb: calc(7.97 * var(--u));
+
+    --card-pt: calc(20 * var(--u));
+    --card-px: calc(20 * var(--u));
+    --card-pb: calc(28 * var(--u));
+    --card-left-x: calc(18 * var(--u));
+    --card-left-y: 16%;
+    --card-right-x: calc(18 * var(--u));
+    --card-right-y: 39%;
+
+    --counter-left: calc(18 * var(--u));
+    --counter-bottom: calc(28.4 * var(--u));
+  }
+}

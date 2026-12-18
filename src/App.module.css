@@ -1,0 +1,47 @@
+.main {
+  position: relative;
+  height: var(--scene-h);
+}
+
+.stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--color-stage);
+}
+
+.unitProbe {
+  position: absolute;
+  width: calc(100 * var(--u));
+  height: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.caveHost {
+  position: absolute;
+  inset: 0;
+}
+
+.caveCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: var(--cave-shade);
+}
+
+.contentLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
